@@ -12,7 +12,7 @@ override func viewDidLoad() {
 
 // MARK: - Setup
 func setup() {
-  setup<#T##functionName#>()
+  setup<#T##functionName#>
   layout()
 }
 
