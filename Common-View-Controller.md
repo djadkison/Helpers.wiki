@@ -6,27 +6,27 @@ let <#T##view#> = <#T##UIView()#>
 
 // MARK: - Lifecycle
 override func viewDidLoad() {
-  super.viewDidLoad()
-  setup()
+    super.viewDidLoad()
+    setup()
 }
 
 // MARK: - Setup
 func setup() {
-  setup<#T##functionName#>
-  layout()
+    setup<#T##functionName#>
+    layout()
 }
 
 private func setup<#T##functionName#>() {
-  <#T##view#>.addSubview(<#T##view#>)
+    <#T##view#>.addSubview(<#T##view#>)
 }
 
 // MARK: - Layout
 private func layout() {
   
-  <#T##view#>.translatesAutoresizingMaskIntoConstraints = false
+    <#T##view#>.translatesAutoresizingMaskIntoConstraints = false
   
-  NSLayoutConstraint.activate([
+    NSLayoutConstraint.activate([
   
-  ])
+    ])
 }
 ```
